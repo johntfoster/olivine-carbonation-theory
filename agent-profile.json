@@ -12,9 +12,59 @@
     },
     "opencode": {
       "skills_dir": ".opencode/skills"
+    },
+    "codex-legacy": {
+      "skills_dir": ".codex/skills"
     }
   },
   "routes": [
+    {
+      "any": [
+        "scientific authority",
+        "superseded formulation",
+        "resolve authority",
+        "resume research"
+      ],
+      "skills": [
+        "scientific-authority-resolver"
+      ],
+      "profiles": []
+    },
+    {
+      "any": [
+        "author correction",
+        "correction regression",
+        "preserve corrections"
+      ],
+      "skills": [
+        "author-correction-regression-guard"
+      ],
+      "profiles": []
+    },
+    {
+      "any": [
+        "numerical troubleshooting",
+        "diagnose convergence",
+        "unexpected simulation",
+        "conservation discrepancy"
+      ],
+      "skills": [
+        "hypothesis-driven-numerical-troubleshooting"
+      ],
+      "profiles": []
+    },
+    {
+      "any": [
+        "review convergence",
+        "review churn",
+        "recurring review",
+        "review cycle convergence"
+      ],
+      "skills": [
+        "review-cycle-convergence-controller"
+      ],
+      "profiles": []
+    },
     {
       "any": [
         "portfolio",
@@ -247,5 +297,11 @@
     }
   },
   "manuscript_root": "paper/main.tex",
-  "build_directory": "build"
+  "build_directory": "build",
+  "shared_workflow": {
+    "path": ".agent/shared",
+    "repository": "https://github.com/johntfoster/research-agent-workflows.git",
+    "revision": "26bba699cacd51085390f2857791d1ecac2ee3c3",
+    "release": "v0.4.1"
+  }
 }

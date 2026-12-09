@@ -22,3 +22,9 @@ moose_app/**/.libs/
 moose_app/**/*.lo
 moose_app/**/*.lo.d
 moose_app/.previous_test_results.json
+/.agent-runtime/
+/.claude/skills/
+/.agents/skills/
+/.github/skills/
+/.opencode/skills/
+/.codex/skills/
